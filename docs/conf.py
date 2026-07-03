@@ -1,5 +1,6 @@
 import os
 import sys
+from sphinx.locale import _
 
 sys.path.insert(0, os.path.abspath(".."))
 
@@ -114,7 +115,7 @@ html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_show_sourcelink = False
 html_copy_source = False
-html_title = "xlwings Documentation"
+html_title = _("xlwings Documentation")
 html_favicon = "_static/favicon.png"
 html_extra_path = ["_static/opensource_licenses2.html"]
 html_domain_indices = False
@@ -140,7 +141,7 @@ html_theme_options = {
         "color-brand-content": "#3fbf5f",
         "color-announcement-background": "#28a745",
     },
-    "announcement": '<a href="https://lite.xlwings.org/" target="_blank"> xlwings Lite</a> is now available in the add-in store for free!</a>',
+    "announcement": _('<a href="https://lite.xlwings.org/" target="_blank">xlwings Lite</a> is now available in the add-in store for free!'),
 }
 
 copybutton_prompt_text = r">>> |\.\.\. |\$ |In \[\d*\]: | {2,5}\.\.\.: | {5,8}: "
